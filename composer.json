@@ -1,0 +1,34 @@
+{
+  "name": "besnovatyj/debug-panel-modules",
+  "description": "Yii2 debug-панель со списком зарегистрированных модулей приложения и их конфигом (dev-only).",
+  "version": "1.0.0",
+  "type": "yii2-extension",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Besnovatyj",
+      "email": "your-email@example.com"
+    }
+  ],
+  "minimum-stability": "stable",
+  "keywords": [
+    "yii2",
+    "debug",
+    "cms"
+  ],
+  "config": {
+    "sort-packages": true
+  },
+  "require": {
+    "php": ">=8.4",
+    "ext-mbstring": "*",
+    "yiisoft/yii2": "~2.0.0",
+    "yiisoft/yii2-bootstrap5": "~2.0.0",
+    "yiisoft/yii2-debug": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Besnovatyj\\DebugPanelModules\\": "src/"
+    }
+  }
+}

@@ -1,7 +1,6 @@
 {
   "name": "besnovatyj/debug-panel-modules",
   "description": "Yii2 debug-панель со списком зарегистрированных модулей приложения и их конфигом (dev-only).",
-  "version": "1.0.0",
   "type": "yii2-extension",
   "license": "MIT",
   "authors": [
